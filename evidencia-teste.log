@@ -1,0 +1,115 @@
+Request method:	GET
+Request URI:	https://api.trello.com/1/actions/592f11060f95a3d3d46a987a
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:			<none>
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Content-Length: 1240
+Connection: keep-alive
+Date: Wed, 19 Nov 2025 01:39:09 GMT
+Referrer-Policy: strict-origin-when-cross-origin
+X-Dns-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: DENY
+X-Permitted-Cross-Domain-Policies: none
+Surrogate-Control: no-store
+Cache-Control: max-age=0, must-revalidate, no-cache, no-store
+Expires: Thu, 01 Jan 1970 00:00:00
+X-Trello-Version: 1.402555.0
+X-Trello-Environment: Production
+Set-Cookie: dsc=449f47be0a6fb100c1ebd6d77f288fc7c0adfe61ce7683bdf53aea6922c620a8; Path=/; Expires=Wed, 03 Dec 2025 01:39:09 GMT; Secure; SameSite=None
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, PUT, POST, DELETE
+Access-Control-Allow-Headers: Authorization, Accept, Content-Type
+Access-Control-Expose-Headers: x-rate-limit-api-key-interval-ms, x-rate-limit-api-key-max, x-rate-limit-api-key-remaining, x-rate-limit-api-token-interval-ms, x-rate-limit-api-token-max, x-rate-limit-api-token-remaining, retry-after
+X-Rate-Limit-Asap-Interval-Ms: 10000
+X-Rate-Limit-Asap-Max: 1000000
+X-Rate-Limit-Asap-Remaining: 995846
+X-Server-Time: 1763516349051
+Server: AtlassianEdge
+X-Content-Type-Options: nosniff
+X-Xss-Protection: 1; mode=block
+Atl-Traceid: 0de8a1bf5ad64cff8c412ea8e6d88d2a
+Atl-Request-Id: 0de8a1bf-5ad6-4cff-8c41-2ea8e6d88d2a
+Strict-Transport-Security: max-age=63072000; preload
+Report-To: {"endpoints": [{"url": "https://dz8aopenkvv6s.cloudfront.net"}], "group": "endpoint-1", "include_subdomains": true, "max_age": 600}
+Nel: {"failure_fraction": 0.001, "include_subdomains": true, "max_age": 600, "report_to": "endpoint-1"}
+Server-Timing: atl-edge;dur=56,atl-edge-internal;dur=10,atl-edge-upstream;dur=47,atl-edge-pop;desc="aws-us-east-1"
+X-Cache: Miss from cloudfront
+Via: 1.1 c2761574cbe389b10159cc8d5f7ba6da.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: GRU3-P3
+X-Amz-Cf-Id: QOMCpIk1lFWXV_UdJPzc62zU09zNIFRO_Gnp3I9Acj0RE71G0VgKkQ==
+
+{
+    "id": "592f11060f95a3d3d46a987a",
+    "idMemberCreator": "5191197f9433cf5507006338",
+    "data": {
+        "list": {
+            "name": "Professional",
+            "id": "54a17e9db559f0356ce022e4"
+        },
+        "board": {
+            "shortLink": "BdarzfKF",
+            "name": "Life Goals",
+            "id": "54a17d76d4a5072e3931736b"
+        },
+        "card": {
+            "shortLink": "gplJv6dx",
+            "idShort": 2,
+            "name": "Increase revenue by 10%",
+            "id": "54a1844d304d9736e54d2546",
+            "due": "2017-12-12T17:00:00.000Z"
+        },
+        "old": {
+            "due": "2017-05-01T16:00:00.000Z"
+        }
+    },
+    "appCreator": null,
+    "type": "updateCard",
+    "date": "2017-05-31T18:52:54.933Z",
+    "limits": null,
+    "display": {
+        "translationKey": "action_changed_a_due_date",
+        "entities": {
+            "card": {
+                "type": "card",
+                "id": "54a1844d304d9736e54d2546",
+                "due": "2017-12-12T17:00:00.000Z",
+                "shortLink": "gplJv6dx",
+                "text": "Increase revenue by 10%"
+            },
+            "date": {
+                "type": "date",
+                "date": "2017-12-12T17:00:00.000Z"
+            },
+            "memberCreator": {
+                "type": "member",
+                "id": "5191197f9433cf5507006338",
+                "username": "brian",
+                "text": "briancervino"
+            }
+        }
+    },
+    "memberCreator": {
+        "id": "5191197f9433cf5507006338",
+        "activityBlocked": true,
+        "avatarHash": "6b168a63879423664027836161984f49",
+        "avatarUrl": "https://trello-members.s3.amazonaws.com/5191197f9433cf5507006338/6b168a63879423664027836161984f49",
+        "fullName": "briancervino",
+        "idMemberReferrer": null,
+        "initials": "B",
+        "nonPublic": {
+            
+        },
+        "nonPublicAvailable": true,
+        "username": "brian"
+    }
+}
